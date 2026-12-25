@@ -21,6 +21,17 @@ python vsix_audit.py some-extension.vsix ./unpacked-dir
 **The extension is never installed and none of its code runs.** The `.vsix` (a zip) is read as
 text. Exit code `2` if anything is HIGH/CRITICAL, so it drops into CI or a pre-install hook.
 
+## Use it from your coding agent
+
+```
+/plugin install vsix-audit --marketplace eltociear/supply-chain-audit     # Claude Code
+npx skills add eltociear/vsix-audit                                       # Codex, Cursor and others
+```
+
+Then ask, for example, *"Are these VS Code extensions safe to install?"* The agent runs the scanner, reads the flagged code and explains
+what it found. For all 24 ecosystems at once, install
+[supply-chain-audit](https://github.com/eltociear/supply-chain-audit) instead.
+
 ## Why this exists
 
 The 2025 GlassWorm campaign put self-spreading malware into Open VSX and the VS Code Marketplace.
