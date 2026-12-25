@@ -115,9 +115,9 @@ runs them on install), shell one-liners inside comments, and official vendor ins
 
 ```bash
 python vsix_audit.py file.vsix [dir ...]                 # local .vsix or unpacked extension (dir or dir/extension)
-python vsix_audit.py --openvsx redhat.vscode-yaml        # latest from open-vsx.org
+python vsix_audit.py --openvsx redhat.vscode-yaml        # newest stable release from open-vsx.org
 python vsix_audit.py --openvsx esbenp.prettier-vscode@11.0.0
-python vsix_audit.py --marketplace ms-python.python      # VS Marketplace (latest)
+python vsix_audit.py --marketplace ms-python.python      # VS Marketplace (newest stable release)
 python vsix_audit.py --installed                         # every editor's installed extensions
 python vsix_audit.py --text "eval(atob(x))"              # a string
 python vsix_audit.py --json ...                          # machine-readable
